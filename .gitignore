@@ -1,0 +1,4 @@
+.env
+out/
+*.raw.mp3
+node_modules/
